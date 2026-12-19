@@ -4,52 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Radha Srinivasan | Ragamanis Wellness Centre - Yoga &amp; Mobility in Bengaluru</title>
-    <meta name="description" content="Ragamanis Wellness Centre in Bengaluru, Karnataka, founded by Radha Srinivasan. Online group and 1-on-1 yoga, mobility, strength, resistance training, and breathwork classes worldwide.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://radhayoga.github.io/">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Radha Srinivasan | Ragamanis Wellness Centre">
-    <meta property="og:description" content="Strength, mobility, yoga, resistance training, and breathwork with Radha Srinivasan in Bengaluru and online worldwide.">
-    <meta property="og:url" content="https://radhayoga.github.io/">
-    <meta property="og:image" content="https://radhayoga.github.io/Radha-Srinivasan-Fitness-Flyer.jpg">
-
-    <!-- JSON-LD Structured Data for Google Business Profile / Local SEO -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "HealthAndBeautyBusiness",
-      "name": "Ragamanis Wellness Centre",
-      "url": "https://radhayoga.github.io/",
-      "telephone": "+919880893366",
-      "email": "yogaragamanis@gmail.com",
-      "founder": {
-        "@type": "Person",
-        "name": "Radha Srinivasan",
-        "jobTitle": "Founder & Senior Yoga Specialist",
-        "sameAs": "https://www.linkedin.com/in/radha-srinivasan-8612a31a1/"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "addressCountry": "IN"
-      },
-      "areaServed": [
-        "Bengaluru",
-        "India",
-        "United States",
-        "Worldwide"
-      ],
-      "sameAs": [
-        "https://radhayoga.github.io/",
-        "https://www.linkedin.com/in/radha-srinivasan-8612a31a1/"
-      ]
-    }
-    </script>
-
+    <title>Radha Srinivasan - Yoga Trainer</title>
     <!-- Use a simple, clean font like Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,6 +32,12 @@
             }
         }
 
+        .bg-pattern {
+            background-image: url('https://placehold.co/1920x1080/FFF3E0/5C4033?text=Yoga+Background');
+            background-position: center;
+            background-size: cover;
+        }
+
         .scroll-smooth {
             scroll-behavior: smooth;
         }
@@ -88,6 +49,7 @@
     <!-- Hero Section -->
     <header id="home" class="relative overflow-hidden bg-gradient-to-br from-orange-400 via-red-500 to-yellow-500 text-white shadow-xl">
         <div class="absolute inset-0 z-0 opacity-20">
+            <!-- Warm, subtle background pattern -->
             <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
                 <defs>
                     <radialGradient id="grad1" cx="50%" cy="50%" r="50%">
@@ -106,40 +68,30 @@
         </div>
         <div class="container mx-auto px-4 py-20 md:py-32 relative z-10 flex flex-col md:flex-row items-center justify-center fade-in">
             <div class="text-center md:text-left md:pr-12 mb-8 md:mb-0">
-                <p class="text-sm uppercase tracking-widest font-semibold text-yellow-100 mb-2">
-                    Ragamanis Wellness Centre &bull; Bengaluru, Karnataka
-                </p>
                 <h1 class="text-5xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4">
                     Radha Srinivasan
                 </h1>
                 <p class="text-2xl md:text-3xl font-light mb-6">
-                    Strength &bull; Mobility &bull; Wellness (20+ Years Experience)
+                    A Journey of Wellness
                 </p>
-                <div class="flex flex-wrap justify-center md:justify-start gap-4">
-                    <a href="#contact" class="bg-white text-orange-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-orange-100 transition duration-300 transform hover:scale-105 inline-block">
-                        Book a Free Demo Session
-                    </a>
-                    <a href="#flyer" class="border-2 border-white text-white font-semibold py-3 px-6 rounded-full hover:bg-white hover:bg-opacity-20 transition duration-300 inline-block">
-                        View Program Flyer
-                    </a>
-                </div>
+                <a href="#contact" class="bg-white text-orange-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-orange-100 transition duration-300 transform hover:scale-105 inline-block">
+                    Opt in for a Demo Class
+                </a>
             </div>
             <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl border-4 border-white transform rotate-3 hover:rotate-0 transition duration-500">
-                <img src="Radha LinkedIn pic.jpeg" alt="Radha Srinivasan - Founder of Ragamanis Wellness Centre" class="w-full h-full object-cover">
+                <img src="Radha LinkedIn pic.jpeg" alt="Radha Srinivasan" class="w-full h-full object-cover">
             </div>
         </div>
     </header>
 
     <!-- Navigation Bar -->
-    <nav aria-label="Primary Navigation" class="sticky top-0 z-50 bg-white shadow-lg py-4 transition-all duration-300 transform-gpu translate-y-0">
-        <div class="container mx-auto px-4 flex flex-wrap justify-center gap-4 md:gap-10">
+    <nav class="sticky top-0 z-50 bg-white shadow-lg py-4 transition-all duration-300 transform-gpu translate-y-0">
+        <div class="container mx-auto px-4 flex justify-center space-x-6 md:space-x-12">
             <a href="#about" class="text-gray-600 hover:text-orange-500 font-medium transition-colors duration-200">About</a>
             <a href="#offerings" class="text-gray-600 hover:text-orange-500 font-medium transition-colors duration-200">Offerings</a>
-            <a href="#formats" class="text-gray-600 hover:text-orange-500 font-medium transition-colors duration-200">Formats</a>
-            <a href="#flyer" class="text-gray-600 hover:text-orange-500 font-medium transition-colors duration-200">Flyer</a>
+            <a href="#schedule" class="text-gray-600 hover:text-orange-500 font-medium transition-colors duration-200">Schedule</a>
             <a href="#testimonials" class="text-gray-600 hover:text-orange-500 font-medium transition-colors duration-200">Testimonials</a>
             <a href="#contact" class="text-gray-600 hover:text-orange-500 font-medium transition-colors duration-200">Contact</a>
-            <a href="https://www.linkedin.com/in/radha-srinivasan-8612a31a1/" target="_blank" rel="noopener noreferrer" class="text-orange-600 hover:text-orange-700 font-semibold transition-colors duration-200">LinkedIn</a>
         </div>
     </nav>
 
@@ -148,136 +100,143 @@
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-bold text-orange-600 mb-2">About Radha's Philosophy</h2>
-                <p class="text-xl text-gray-600">Holistic yoga, functional strength, and lifelong mobility</p>
+                <p class="text-xl text-gray-600">The journey inward, to a state of balance</p>
             </div>
             <div class="flex flex-col md:flex-row items-center md:items-start space-y-12 md:space-y-0 md:space-x-16">
                 <div class="w-full md:w-1/2">
                     <p class="text-lg md:text-xl leading-relaxed text-gray-700 mb-6">
-                        Founded by Radha Srinivasan in Bengaluru, Karnataka, <strong>Ragamanis Wellness Centre</strong> blends classical yogic depth with practical strength, balance, and mobility coaching for adults and seniors.
+                        Radha's approach to yoga is holistic and deeply transformative. She is cherished by her students for her compassionate teaching and for instilling a deeper understanding of yogic philosophies that go beyond physical practice. Her philosophy is rooted in several core beliefs:
                     </p>
                     <ul class="list-none space-y-4 text-lg text-gray-700">
                         <li class="flex items-start">
-                            <span class="text-orange-500 text-2xl mr-3">&#129496;</span>
+                            <span class="text-orange-500 text-2xl mr-3">🧘</span>
                             <div>
-                                <strong class="text-gray-800">The Eight Limbs of Yoga:</strong> Grounded in Patanjali's teachings, cultivating steady physical alignment, mental clarity, and emotional balance.
+                                <strong class="text-gray-800">The Eight Limbs of Yoga:</strong> Her outlook is deeply inclined toward the "Eight Limbs of Yoga" from Patanjali. She teaches that yoga is an inward journey that brings immense satisfaction and a state of balance on physical, mental, and emotional levels.
                             </div>
                         </li>
                         <li class="flex items-start">
-                            <span class="text-orange-500 text-2xl mr-3">&#129504;</span>
+                            <span class="text-orange-500 text-2xl mr-3">🧠</span>
                             <div>
-                                <strong class="text-gray-800">Breathwork &amp; Mindful Control:</strong> Breath-led pacing, pranayama, and guided relaxation that build confidence and resilience.
+                                <strong class="text-gray-800">Mastering the Mind over Matter:</strong> Radha believes that mastering the mind can lead to self-conviction. Her classes weave in meditation techniques, applying ancient wisdom in a useful and understandable way.
                             </div>
                         </li>
                         <li class="flex items-start">
-                            <span class="text-orange-500 text-2xl mr-3">&#128161;</span>
+                            <span class="text-orange-500 text-2xl mr-3">💡</span>
                             <div>
-                                <strong class="text-gray-800">First-Principles Adaptation:</strong> Thoughtful modifications using everyday props, bands, and bodyweight progressions tailored to individual needs.
+                                <strong class="text-gray-800">First Principles Thinking:</strong> Her classes are simple and relatable, aligning with the core Patanjali system. She uses simple props found at home, promoting a sustainable and fundamental approach to fitness.
                             </div>
                         </li>
                     </ul>
                 </div>
                 <div class="w-full md:w-1/2 flex justify-center">
                     <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl border-4 border-white transform -rotate-3 hover:rotate-0 transition duration-500">
-                        <img src="Radha Srinivasan.jpg" alt="Radha Srinivasan yoga and mobility coaching" class="w-full h-full object-cover">
+                        <img src="Radha Srinivasan.jpg" alt="Radha's Philosophy" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Offerings Section (Updated from Flyer) -->
+    <!-- Offerings Section -->
     <section id="offerings" class="py-16 md:py-24 bg-white fade-in">
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-red-600 mb-2">Core Focus Areas &amp; Offerings</h2>
-                <p class="text-xl text-gray-600">Strength &bull; Resistance Training &bull; Yoga &bull; Mobility</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-red-600 mb-2">Innovative Techniques and Offerings</h2>
+                <p class="text-xl text-gray-600">Making every session joyful and welcoming</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-                <!-- Card 1 -->
+                <!-- Card 1: Creative Program Designs -->
                 <div class="bg-yellow-50 p-8 rounded-2xl shadow-lg border border-yellow-200 hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
-                    <h3 class="text-2xl font-semibold text-center text-yellow-800 mb-3">Strength &amp; Resistance Training</h3>
+                    <div class="flex items-center justify-center mb-4">
+                        <img src="https://placehold.co/100x100/FFF8DC/FFD700?text=Creativity" alt="Creativity Icon" class="w-24 h-24 rounded-full border-4 border-yellow-300">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-center text-yellow-800 mb-3">Creative Program Designs</h3>
                     <p class="text-gray-700 text-center">
-                        Progressive resistance band, light-weight, and core/abs conditioning designed to protect joints, support bone health, and build everyday stamina.
+                        Radha designs classes around fun themes like "Yoga with Props," "Facial Yoga," and "Aqua Yoga". She also integrates flute music and mantras to set the tone and pace of sessions.
                     </p>
                 </div>
-                <!-- Card 2 -->
+                <!-- Card 2: Personalized & Group Routines -->
                 <div class="bg-red-50 p-8 rounded-2xl shadow-lg border border-red-200 hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
-                    <h3 class="text-2xl font-semibold text-center text-red-800 mb-3">Yoga, Mobility &amp; Balance</h3>
+                    <div class="flex items-center justify-center mb-4">
+                        <img src="https://placehold.co/100x100/FFCCCC/FF0000?text=Personalized" alt="Personalization Icon" class="w-24 h-24 rounded-full border-4 border-red-300">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-center text-red-800 mb-3">Personalized & Group Routines</h3>
                     <p class="text-gray-700 text-center">
-                        Joint-friendly mobility flows, stability drills, prop-assisted asanas, and safe modifications for group cohorts and personalized 1-on-1 sessions.
+                        She provides personalized attention in both group and private sessions. She tailors modifications to accommodate different skill levels and physical conditions.
                     </p>
                 </div>
-                <!-- Card 3 -->
+                <!-- Card 3: Gamification of Fitness -->
                 <div class="bg-orange-50 p-8 rounded-2xl shadow-lg border border-orange-200 hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2">
-                    <h3 class="text-2xl font-semibold text-center text-orange-800 mb-3">Breathwork &amp; Worldwide Online Classes</h3>
+                    <div class="flex items-center justify-center mb-4">
+                        <img src="https://placehold.co/100x100/FFE0B2/FF8C00?text=Gamification" alt="Gamification Icon" class="w-24 h-24 rounded-full border-4 border-orange-300">
+                    </div>
+                    <h3 class="text-2xl font-semibold text-center text-orange-800 mb-3">Gamification of Fitness</h3>
                     <p class="text-gray-700 text-center">
-                        Restorative breathwork and wellness routines delivered live online across India, the USA, and global time zones with attentive coaching.
+                        Radha incorporates fun challenges, like holding a plank or mastering a specific pose, to motivate her students. Her goal is to keep the sessions engaging and fun.
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Class Formats Section (Replaces Static Schedule) -->
-    <section id="formats" class="py-16 md:py-24 bg-gradient-to-br from-red-100 to-yellow-200 fade-in">
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-16 md:py-24 bg-gradient-to-br from-red-100 to-yellow-200 fade-in">
         <div class="container mx-auto px-4">
             <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-orange-600 mb-2">Class Formats &amp; Batch Availability</h2>
-                <p class="text-xl text-gray-700">Inquire for Live Batch Timings</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-orange-600 mb-2">Class Schedule</h2>
+                <p class="text-xl text-gray-600">Find the perfect time to start your journey</p>
             </div>
-            <div class="max-w-4xl mx-auto bg-white p-8 md:p-10 rounded-2xl shadow-lg border border-gray-200">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-                    <div class="p-5 rounded-xl bg-yellow-50 border border-yellow-200">
-                        <h3 class="font-bold text-lg text-yellow-900 mb-2">Morning &amp; Daytime Cohorts</h3>
-                        <p class="text-gray-700 text-sm">
-                            Structured online sessions tailored for India schedules, blending yoga, mobility, core work, and breathwork.
-                        </p>
-                    </div>
-                    <div class="p-5 rounded-xl bg-orange-50 border border-orange-200">
-                        <h3 class="font-bold text-lg text-orange-900 mb-2">International Online Slots</h3>
-                        <p class="text-gray-700 text-sm">
-                            Live virtual batches coordinated for participants in the USA, Europe, and global time zones.
-                        </p>
-                    </div>
-                    <div class="p-5 rounded-xl bg-red-50 border border-red-200">
-                        <h3 class="font-bold text-lg text-red-900 mb-2">Group &amp; 1-on-1 Coaching</h3>
-                        <p class="text-gray-700 text-sm">
-                            Small-group camaraderie or individualized 1-on-1 guidance focused on strength, balance, and recovery.
-                        </p>
-                    </div>
+            <div class="max-w-3xl mx-auto bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">On-going classes:</h3>
+                <div class="overflow-x-auto mb-8">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="bg-yellow-50">
+                                <th class="py-3 px-4 font-bold text-yellow-800 rounded-tl-lg">Days</th>
+                                <th class="py-3 px-4 font-bold text-yellow-800">Time (IST)</th>
+                                <th class="py-3 px-4 font-bold text-yellow-800 rounded-tr-lg">Class Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-3 px-4 border-b border-gray-200">Mon-Wed-Friday</td>
+                                <td class="py-3 px-4 border-b border-gray-200">5:30 - 6:30 am</td>
+                                <td class="py-3 px-4 border-b border-gray-200">Yoga class</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 border-b border-gray-200 bg-gray-50">Mon-Tue-Wed-Thu-Fri</td>
+                                <td class="py-3 px-4 border-b border-gray-200 bg-gray-50">9:30 am - 10:30 am</td>
+                                <td class="py-3 px-4 border-b border-gray-200 bg-gray-50">Mixed format class*</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 border-b border-gray-200">International classes (Saturday)</td>
+                                <td class="py-3 px-4 border-b border-gray-200">6:00 am UK time</td>
+                                <td class="py-3 px-4 border-b border-gray-200">Yoga class</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
-                <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-gray-200">
-                    <p class="text-gray-700 text-center sm:text-left">
-                        <strong>Inquire for Live Batch Timings:</strong> Batch seats and time zones are confirmed directly via WhatsApp or phone.
-                    </p>
-                    <div class="flex flex-wrap gap-3">
-                        <a href="https://wa.me/919880893366?text=Hello%20Radha%2C%20I%20would%20like%20to%20inquire%20about%20live%20batch%20timings%20and%20a%20demo%20session." target="_blank" rel="noopener noreferrer" class="bg-green-600 text-white font-semibold py-2.5 px-5 rounded-full hover:bg-green-700 transition">
-                            WhatsApp +91 9880893366
-                        </a>
-                        <a href="tel:+919880893366" class="bg-orange-600 text-white font-semibold py-2.5 px-5 rounded-full hover:bg-orange-700 transition">
-                            Call Now
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Flyer Tab / Section -->
-    <section id="flyer" class="py-16 md:py-24 bg-white fade-in">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-orange-600 mb-2">Program Flyer</h2>
-                <p class="text-xl text-gray-600">Strength &bull; Mobility &bull; Wellness &mdash; Online Classes Worldwide</p>
-            </div>
-            <div class="max-w-2xl mx-auto bg-gray-50 p-4 sm:p-6 rounded-2xl shadow-xl border border-orange-200">
-                <img src="Radha-Srinivasan-Fitness-Flyer.jpg" alt="Ragamanis Wellness Centre flyer featuring Strength, Mobility, Resistance Training, Yoga, Breathwork, Balance, and Online Classes Worldwide" class="w-full h-auto rounded-xl">
-                <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-700">
-                    <p>Founder: <strong>Radha Srinivasan</strong> &bull; <strong>Ragamanis Wellness Centre</strong>, Bengaluru</p>
-                    <a href="Radha-Srinivasan-Fitness-Flyer.jpg" download class="text-orange-600 font-semibold hover:underline">
-                        Open / Download Flyer
-                    </a>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">New class planned:</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="bg-orange-50">
+                                <th class="py-3 px-4 font-bold text-orange-800 rounded-tl-lg">Days</th>
+                                <th class="py-3 px-4 font-bold text-orange-800">Time (IST)</th>
+                                <th class="py-3 px-4 font-bold text-orange-800 rounded-tr-lg">Class Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-3 px-4">Mon-Tues-Wed-Thu-Fri</td>
+                                <td class="py-3 px-4">5:00 - 6:00 pm</td>
+                                <td class="py-3 px-4">Mixed format class*</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
+                <p class="text-sm mt-4 text-gray-600">*Mixed format class includes Cardio, Core Strengthening, Yoga, Pranayama, and Thera-band exercises. New classes are subject to the availability of 6-8 students.</p>
             </div>
         </div>
     </section>
@@ -290,36 +249,42 @@
                 <p class="text-xl text-gray-600">The profound impact of Radha's teachings</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
                 <div class="bg-white p-8 rounded-2xl shadow-lg border border-orange-200 transform hover:scale-105 transition-transform duration-300">
                     <p class="text-gray-700 italic text-center mb-4">
                         "From bedridden to walking stick to slow Yoga doer to runner, my improvement is tremendous and people who have seen me going through these are wonder-struck."
                     </p>
                     <p class="font-bold text-center text-orange-600">- Padma Nagesh</p>
                 </div>
+                <!-- Testimonial 2 -->
                 <div class="bg-white p-8 rounded-2xl shadow-lg border border-red-200 transform hover:scale-105 transition-transform duration-300">
                     <p class="text-gray-700 italic text-center mb-4">
                         "She has always been a good leader who leads from the front. She fights our weaknesses with us and makes it her battle as well."
                     </p>
                     <p class="font-bold text-center text-red-600">- Anupama Shetty</p>
                 </div>
+                <!-- Testimonial 3 -->
                 <div class="bg-white p-8 rounded-2xl shadow-lg border border-yellow-200 transform hover:scale-105 transition-transform duration-300">
                     <p class="text-gray-700 italic text-center mb-4">
                         "It felt like surrendering to a mentor who was going to challenge my fears. Just like a godmother, she prepared my mind and body from inception to reality."
                     </p>
                     <p class="font-bold text-center text-yellow-600">- Sreepriya</p>
                 </div>
+                <!-- Testimonial 4 -->
                 <div class="bg-white p-8 rounded-2xl shadow-lg border border-orange-200 transform hover:scale-105 transition-transform duration-300">
                     <p class="text-gray-700 italic text-center mb-4">
                         "I am happy to take things as they come, thanks to Radha. Today, my health vitals and weight are all good, thanks to Radha."
                     </p>
                     <p class="font-bold text-center text-orange-600">- Shefali Bansal</p>
                 </div>
+                <!-- Testimonial 5 -->
                 <div class="bg-white p-8 rounded-2xl shadow-lg border border-red-200 transform hover:scale-105 transition-transform duration-300">
                     <p class="text-gray-700 italic text-center mb-4">
                         "I've known Radha Aunty (or Shobs, as I call her) since I was in school. She was first introduced to me as my mother's friend and trainer, but she's grown to be so much more in my life. My aunt, teacher, friend and most importantly, someone I call my own."
                     </p>
                     <p class="font-bold text-center text-red-600">- Ameya Thachappilly</p>
                 </div>
+                <!-- Testimonial 6 -->
                 <div class="bg-white p-8 rounded-2xl shadow-lg border border-yellow-200 transform hover:scale-105 transition-transform duration-300">
                     <p class="text-gray-700 italic text-center mb-4">
                         "She is not a teacher, she is a Guru for all of us, and she cares for all of us. I wish God would give more energy and power to Radha to help students like me."
@@ -330,42 +295,42 @@
         </div>
     </section>
 
-    <!-- Contact & Dedicated NAP Block -->
+    <!-- Contact Section -->
     <section id="contact" class="py-16 md:py-24 bg-gradient-to-br from-orange-400 via-red-500 to-yellow-500 text-white fade-in">
         <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold mb-4">Book a Free Demo Session &bull; Inquire for Live Batch Timings</h2>
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Interested? Opt in for a Demo Class! & Call/Whatsapp Me @ +91 98808 93366</h2>
             <p class="text-lg md:text-xl font-light mb-8">
-                Call or WhatsApp +91 9880893366 to confirm your live batch slot.
+                Take the first step towards a healthier, happier you.
             </p>
-
-            <!-- Plain, Crawlable NAP Block -->
-            <address class="not-italic max-w-xl mx-auto bg-white bg-opacity-95 text-gray-800 rounded-2xl p-6 shadow-xl mb-8 text-left space-y-1.5">
-                <p class="text-xl font-bold text-orange-700">Ragamanis Wellness Centre</p>
-                <p><strong>Founder:</strong> Radha Srinivasan</p>
-                <p><strong>Location:</strong> Bengaluru, Karnataka, India</p>
-                <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919880893366" class="underline hover:text-orange-600">+91 9880893366</a></p>
-                <p><strong>Email:</strong> <a href="mailto:yogaragamanis@gmail.com" class="underline hover:text-orange-600">yogaragamanis@gmail.com</a></p>
-                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/radha-srinivasan-8612a31a1/" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">linkedin.com/in/radha-srinivasan-8612a31a1</a></p>
-            </address>
-
-            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6">
-                <a href="tel:+919880893366" class="flex items-center bg-white text-orange-600 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-orange-100 transition duration-300">
-                    Call +91 9880893366
-                </a>
-                <a href="https://wa.me/919880893366?text=Hello%20Radha%2C%20I%20would%20like%20to%20book%20a%20free%20demo%20session." target="_blank" rel="noopener noreferrer" class="flex items-center bg-green-600 text-white font-bold py-3 px-6 rounded-full shadow-lg hover:bg-green-700 transition duration-300">
-                    WhatsApp Demo Request
-                </a>
-                <a href="mailto:yogaragamanis@gmail.com" class="flex items-center bg-white text-orange-600 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-orange-100 transition duration-300">
-                    Email Me
-                </a>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+                <div class="flex items-center space-x-3">
+                    <a href="tel:+919880893366" class="flex items-center bg-white text-orange-600 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-orange-100 transition duration-300">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.774a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-1a11.05 11.05 0 01-10-10V3z"></path>
+                        </svg>
+                       Call Me
+                    </a>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <a href="mailto:yogaragamanis@gmail.com" class="flex items-center bg-white text-orange-600 font-bold py-3 px-6 rounded-full shadow-lg hover:bg-orange-100 transition duration-300">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                        </svg>
+                        Email Me
+                    </a>
+                </div>
             </div>
+            <a href="#schedule" class="mt-6 md:mt-8 inline-block text-white border-2 border-white font-medium py-2 px-6 rounded-full hover:bg-white hover:bg-opacity-20 transition duration-300">
+                View Class Timings
+            </a>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-800 text-gray-300 py-6 text-center px-4">
-        <p>&copy; 2026 Ragamanis Wellness Centre, Bengaluru &mdash; +91 9880893366. All rights reserved.</p>
+    <footer class="bg-gray-800 text-gray-300 py-6 text-center">
+        <p>&copy; 2025 Radha Srinivasan. All rights reserved.</p>
     </footer>
 </body>
-
 </html>
+
